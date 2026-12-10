@@ -1,10 +1,19 @@
 {
   "dealership": "Tacoma Dodge Chrysler Jeep Ram",
-  "generated_at": "2026-12-10T05:30:10",
-  "vehicle_count": 483,
+  "generated_at": "2026-12-10T12:47:47",
+  "vehicle_count": 536,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
+    {
+      "name": "Used 1994 Nissan Altima 4 DOOR SEDAN",
+      "vin": "1N4BU31D4RC229704",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/used/29d0d9d03576.html",
+      "year": 1994,
+      "make": "Nissan",
+      "model": "Altima 4 DOOR SEDAN",
+      "condition": "used"
+    },
     {
       "name": "Used 2005 Dodge Ram 2500",
       "vin": "3D7KS28C75G799071",
@@ -25,6 +34,17 @@
       "model": "Ranger Sport",
       "condition": "used",
       "price": 12733.0,
+      "price_currency": "USD"
+    },
+    {
+      "name": "Used 2010 Nissan Frontier LE",
+      "vin": "1N6AD0ER2AC435731",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/used/1eabe17a2bd6.html",
+      "year": 2010,
+      "make": "Nissan",
+      "model": "Frontier LE",
+      "condition": "used",
+      "price": 12569.0,
       "price_currency": "USD"
     },
     {
@@ -94,6 +114,28 @@
       "price_currency": "USD"
     },
     {
+      "name": "Used 2014 Kia Sorento LX",
+      "vin": "5XYKT3A64EG528937",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/used/a84bdaa2c4d5.html",
+      "year": 2014,
+      "make": "Kia",
+      "model": "Sorento LX",
+      "condition": "used",
+      "price": 11322.0,
+      "price_currency": "USD"
+    },
+    {
+      "name": "Used 2014 RAM 3500 Longhorn",
+      "vin": "3C63RRNL0EG174610",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/used/d6ec1c4b5bfc.html",
+      "year": 2014,
+      "make": "RAM",
+      "model": "3500 Longhorn",
+      "condition": "used",
+      "price": 47500.0,
+      "price_currency": "USD"
+    },
+    {
       "name": "Used 2014 RAM 1500 Express",
       "vin": "3C6RR7KT8EG305382",
       "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/used/2b5d60131482.html",
@@ -113,6 +155,17 @@
       "model": "2500 Tradesman",
       "condition": "used",
       "price": 15008.0,
+      "price_currency": "USD"
+    },
+    {
+      "name": "Used 2014 Toyota Camry LE",
+      "vin": "4T4BF1FK2ER418812",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/used/1ff3c7fed57b.html",
+      "year": 2014,
+      "make": "Toyota",
+      "model": "Camry LE",
+      "condition": "used",
+      "price": 11722.0,
       "price_currency": "USD"
     },
     {
@@ -138,6 +191,17 @@
       "price_currency": "USD"
     },
     {
+      "name": "Used 2015 Jeep Wrangler Unlimited Sahara",
+      "vin": "1C4HJWEG8FL500519",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/used/b43581b2eb9e.html",
+      "year": 2015,
+      "make": "Jeep",
+      "model": "Wrangler Unlimited Sahara",
+      "condition": "used",
+      "price": 17722.0,
+      "price_currency": "USD"
+    },
+    {
       "name": "Used 2015 Mercedes-Benz GL-Class GL 450",
       "vin": "4JGDF6EEXFA539943",
       "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/used/5bdf7a046a93.html",
@@ -146,6 +210,28 @@
       "model": "GL-Class GL 450",
       "condition": "used",
       "price": 13768.0,
+      "price_currency": "USD"
+    },
+    {
+      "name": "Used 2015 Nissan Rogue SV",
+      "vin": "5N1AT2MV8FC812601",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/used/79d7755f5395.html",
+      "year": 2015,
+      "make": "Nissan",
+      "model": "Rogue SV",
+      "condition": "used",
+      "price": 12176.0,
+      "price_currency": "USD"
+    },
+    {
+      "name": "Used 2015 Toyota Highlander XLE",
+      "vin": "5TDJKRFH7FS223965",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/used/cd5891a86290.html",
+      "year": 2015,
+      "make": "Toyota",
+      "model": "Highlander XLE",
+      "condition": "used",
+      "price": 19222.0,
       "price_currency": "USD"
     },
     {
@@ -182,6 +268,15 @@
       "price_currency": "USD"
     },
     {
+      "name": "Used 2016 Jeep Wrangler Unlimited Rubicon",
+      "vin": "1C4BJWFG0GL275387",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/used/df92917abe5e.html",
+      "year": 2016,
+      "make": "Jeep",
+      "model": "Wrangler Unlimited Rubicon",
+      "condition": "used"
+    },
+    {
       "name": "Used 2016 RAM 1500 Sport",
       "vin": "1C6RR7MT9GS297642",
       "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/used/a020123220dd.html",
@@ -190,6 +285,105 @@
       "model": "1500 Sport",
       "condition": "used",
       "price": 23722.0,
+      "price_currency": "USD"
+    },
+    {
+      "name": "Used 2016 Toyota Tacoma TRD Sport",
+      "vin": "3TMCZ5ANXGM025795",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/used/a32d67e911d7.html",
+      "year": 2016,
+      "make": "Toyota",
+      "model": "Tacoma TRD Sport",
+      "condition": "used",
+      "price": 32499.0,
+      "price_currency": "USD"
+    },
+    {
+      "name": "Used 2017 Jeep Renegade Sport",
+      "vin": "ZACCJBAB8HPF38196",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/used/e81f80f91503.html",
+      "year": 2017,
+      "make": "Jeep",
+      "model": "Renegade Sport",
+      "condition": "used",
+      "price": 10705.0,
+      "price_currency": "USD"
+    },
+    {
+      "name": "Used 2017 Jeep Renegade Sport",
+      "vin": "ZACCJBAB8HPF38196",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/used/cc31caace7d5.html",
+      "year": 2017,
+      "make": "Jeep",
+      "model": "Renegade Sport",
+      "condition": "used",
+      "price": 10705.0,
+      "price_currency": "USD"
+    },
+    {
+      "name": "Used 2017 Jeep Renegade Sport",
+      "vin": "ZACCJBAB8HPF38196",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/used/9d3fc0aa1d14.html",
+      "year": 2017,
+      "make": "Jeep",
+      "model": "Renegade Sport",
+      "condition": "used",
+      "price": 10705.0,
+      "price_currency": "USD"
+    },
+    {
+      "name": "Used 2017 Jeep Renegade Sport",
+      "vin": "ZACCJBAB8HPF38196",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/used/cc98f291e19c.html",
+      "year": 2017,
+      "make": "Jeep",
+      "model": "Renegade Sport",
+      "condition": "used",
+      "price": 10705.0,
+      "price_currency": "USD"
+    },
+    {
+      "name": "Used 2017 Jeep Renegade Sport",
+      "vin": "ZACCJBAB8HPF38196",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/used/f841cb9b0220.html",
+      "year": 2017,
+      "make": "Jeep",
+      "model": "Renegade Sport",
+      "condition": "used",
+      "price": 10705.0,
+      "price_currency": "USD"
+    },
+    {
+      "name": "Used 2017 Jeep Renegade Sport",
+      "vin": "ZACCJBAB8HPF38196",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/used/308050beb22f.html",
+      "year": 2017,
+      "make": "Jeep",
+      "model": "Renegade Sport",
+      "condition": "used",
+      "price": 10705.0,
+      "price_currency": "USD"
+    },
+    {
+      "name": "Used 2017 Jeep Renegade Sport",
+      "vin": "ZACCJBAB8HPF38196",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/used/28dcbfdf0688.html",
+      "year": 2017,
+      "make": "Jeep",
+      "model": "Renegade Sport",
+      "condition": "used",
+      "price": 10705.0,
+      "price_currency": "USD"
+    },
+    {
+      "name": "Used 2017 Jeep Renegade Sport",
+      "vin": "ZACCJBAB8HPF38196",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/used/e5f77eb17bdc.html",
+      "year": 2017,
+      "make": "Jeep",
+      "model": "Renegade Sport",
+      "condition": "used",
+      "price": 10705.0,
       "price_currency": "USD"
     },
     {
@@ -204,23 +398,34 @@
       "price_currency": "USD"
     },
     {
+      "name": "Used 2017 Nissan Rogue SL",
+      "vin": "JN8AT2MV8HW004775",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/used/c1050b3fb849.html",
+      "year": 2017,
+      "make": "Nissan",
+      "model": "Rogue SL",
+      "condition": "used",
+      "price": 12363.0,
+      "price_currency": "USD"
+    },
+    {
+      "name": "Used 2017 RAM 2500 Laramie",
+      "vin": "3C6UR5FJ7HG532039",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/used/223b329cdf94.html",
+      "year": 2017,
+      "make": "RAM",
+      "model": "2500 Laramie",
+      "condition": "used",
+      "price": 32899.0,
+      "price_currency": "USD"
+    },
+    {
       "name": "Used 2017 Toyota Highlander LE",
       "vin": "5TDBZRFH7HS418953",
       "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/used/1eb51a76e8a5.html",
       "year": 2017,
       "make": "Toyota",
       "model": "Highlander LE",
-      "condition": "used",
-      "price": 0.0,
-      "price_currency": "USD"
-    },
-    {
-      "name": "Used 2017 Toyota Sienna",
-      "vin": "5TDXZ3DC4HS801226",
-      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/used/28dcbfdf0688.html",
-      "year": 2017,
-      "make": "Toyota",
-      "model": "Sienna",
       "condition": "used",
       "price": 0.0,
       "price_currency": "USD"
@@ -281,17 +486,6 @@
       "price_currency": "USD"
     },
     {
-      "name": "Used 2018 Tesla Model 3 Long Range Battery",
-      "vin": "5YJ3E1EB7JF183835",
-      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/used/e5f77eb17bdc.html",
-      "year": 2018,
-      "make": "Tesla",
-      "model": "Model 3 Long Range Battery",
-      "condition": "used",
-      "price": 26513.0,
-      "price_currency": "USD"
-    },
-    {
       "name": "Used 2018 Toyota RAV4 Adventure",
       "vin": "2T3RFREV7JW803481",
       "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/used/c7ff92bcae8c.html",
@@ -311,6 +505,17 @@
       "model": "Tacoma TRD Off Road",
       "condition": "used",
       "price": 33541.0,
+      "price_currency": "USD"
+    },
+    {
+      "name": "Used 2019 Audi Q5 Premium",
+      "vin": "WA1ANAFY5K2086478",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/used/194622f2fb99.html",
+      "year": 2019,
+      "make": "Audi",
+      "model": "Q5 Premium",
+      "condition": "used",
+      "price": 20646.0,
       "price_currency": "USD"
     },
     {
@@ -336,6 +541,15 @@
       "price_currency": "USD"
     },
     {
+      "name": "Used 2019 Chrysler 300 300S",
+      "vin": "2C3CCABG1KH516665",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/used/b7982f11f008.html",
+      "year": 2019,
+      "make": "Chrysler",
+      "model": "300 300S",
+      "condition": "used"
+    },
+    {
       "name": "Used 2019 Dodge Journey SE Value Pkg",
       "vin": "3C4PDCAB6KT858227",
       "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/used/985f69f023ac.html",
@@ -355,6 +569,17 @@
       "model": "Journey SE",
       "condition": "used",
       "price": 8022.0,
+      "price_currency": "USD"
+    },
+    {
+      "name": "Used 2019 Ford Super Duty F-350 DRW LARIAT",
+      "vin": "1FT8W3DT7KEG04996",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/used/91c99a15afcf.html",
+      "year": 2019,
+      "make": "Ford",
+      "model": "Super Duty F-350 DRW LARIAT",
+      "condition": "used",
+      "price": 51799.0,
       "price_currency": "USD"
     },
     {
@@ -413,6 +638,17 @@
       "price_currency": "USD"
     },
     {
+      "name": "Used 2020 Chevrolet Silverado 1500 LT",
+      "vin": "1GCUYDED8LZ115121",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/used/52874a144074.html",
+      "year": 2020,
+      "make": "Chevrolet",
+      "model": "Silverado 1500 LT",
+      "condition": "used",
+      "price": 20200.0,
+      "price_currency": "USD"
+    },
+    {
       "name": "Used 2020 Chevrolet Express Cargo Van Work Van",
       "vin": "1GCWGAFG9L1178035",
       "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/used/053c4d2d0c80.html",
@@ -465,6 +701,17 @@
       "model": "Durango GT Plus",
       "condition": "used",
       "price": 16642.0,
+      "price_currency": "USD"
+    },
+    {
+      "name": "Used 2020 Ford Escape SE Sport Hybrid",
+      "vin": "1FMCU9BZ8LUC53285",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/used/75f50c2f8e2a.html",
+      "year": 2020,
+      "make": "Ford",
+      "model": "Escape SE Sport Hybrid",
+      "condition": "used",
+      "price": 14722.0,
       "price_currency": "USD"
     },
     {
@@ -534,25 +781,14 @@
       "price_currency": "USD"
     },
     {
-      "name": "Used 2020 RAM 1500 Big Horn",
-      "vin": "1C6SRFFT2LN312418",
-      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/used/cc31caace7d5.html",
+      "name": "Used 2020 Tesla Model 3 Standard Range Plus",
+      "vin": "5YJ3E1EA4LF625237",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/used/afb8dd233fcb.html",
       "year": 2020,
-      "make": "RAM",
-      "model": "1500 Big Horn",
+      "make": "Tesla",
+      "model": "Model 3 Standard Range Plus",
       "condition": "used",
-      "price": 40680.0,
-      "price_currency": "USD"
-    },
-    {
-      "name": "Used 2020 RAM 1500 Laramie",
-      "vin": "1C6SRFJTXLN145863",
-      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/used/9d3fc0aa1d14.html",
-      "year": 2020,
-      "make": "RAM",
-      "model": "1500 Laramie",
-      "condition": "used",
-      "price": 40727.0,
+      "price": 28395.0,
       "price_currency": "USD"
     },
     {
@@ -589,6 +825,17 @@
       "price_currency": "USD"
     },
     {
+      "name": "Used 2021 Chevrolet Spark 1LT",
+      "vin": "KL8CD6SA1MC219279",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/used/23e447baa8a1.html",
+      "year": 2021,
+      "make": "Chevrolet",
+      "model": "Spark 1LT",
+      "condition": "used",
+      "price": 12558.0,
+      "price_currency": "USD"
+    },
+    {
       "name": "Used 2021 GMC Sierra 1500 AT4",
       "vin": "1GTU9EET3MZ350957",
       "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/used/cc07e337d5bf.html",
@@ -611,6 +858,17 @@
       "price_currency": "USD"
     },
     {
+      "name": "Used 2021 Jeep Grand Cherokee Limited",
+      "vin": "1C4RJFBG3MC646526",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/used/69feec5b788d.html",
+      "year": 2021,
+      "make": "Jeep",
+      "model": "Grand Cherokee Limited",
+      "condition": "used",
+      "price": 18328.0,
+      "price_currency": "USD"
+    },
+    {
       "name": "Used 2021 Jeep Grand Cherokee L Laredo",
       "vin": "1C4RJKAGXM8167890",
       "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/used/145224f97451.html",
@@ -618,7 +876,7 @@
       "make": "Jeep",
       "model": "Grand Cherokee L Laredo",
       "condition": "used",
-      "price": 31978.0,
+      "price": 20195.0,
       "price_currency": "USD"
     },
     {
@@ -630,6 +888,17 @@
       "model": "Grand Cherokee L Overland",
       "condition": "used",
       "price": 27282.0,
+      "price_currency": "USD"
+    },
+    {
+      "name": "Used 2021 Kia Seltos S",
+      "vin": "KNDEUCAA4M7100022",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/used/6f1c16eb6b9a.html",
+      "year": 2021,
+      "make": "Kia",
+      "model": "Seltos S",
+      "condition": "used",
+      "price": 14755.0,
       "price_currency": "USD"
     },
     {
@@ -666,6 +935,17 @@
       "price_currency": "USD"
     },
     {
+      "name": "Used 2021 Nissan Rogue SL",
+      "vin": "JN8AT3CB6MW228585",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/used/8976e841a427.html",
+      "year": 2021,
+      "make": "Nissan",
+      "model": "Rogue SL",
+      "condition": "used",
+      "price": 21506.0,
+      "price_currency": "USD"
+    },
+    {
       "name": "Used 2021 Subaru Forester Premium",
       "vin": "JF2SKAFC4MH488436",
       "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/used/64175e3f0f24.html",
@@ -677,14 +957,36 @@
       "price_currency": "USD"
     },
     {
-      "name": "Used 2021 Volkswagen Jetta",
+      "name": "Used 2021 Subaru Forester Sport",
+      "vin": "JF2SKARC9MH417342",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/used/9a4e0166d21c.html",
+      "year": 2021,
+      "make": "Subaru",
+      "model": "Forester Sport",
+      "condition": "used",
+      "price": 22890.0,
+      "price_currency": "USD"
+    },
+    {
+      "name": "Used 2021 Toyota Venza XLE",
+      "vin": "JTEAAAAH4MJ077770",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/used/8e72295dbcbf.html",
+      "year": 2021,
+      "make": "Toyota",
+      "model": "Venza XLE",
+      "condition": "used",
+      "price": 25500.0,
+      "price_currency": "USD"
+    },
+    {
+      "name": "Used 2021 Volkswagen Jetta S",
       "vin": "3VWC57BUXMM100243",
       "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/used/8ad05fc2fc4d.html",
       "year": 2021,
       "make": "Volkswagen",
-      "model": "Jetta",
+      "model": "Jetta S",
       "condition": "used",
-      "price": 0.0,
+      "price": 15432.0,
       "price_currency": "USD"
     },
     {
@@ -732,6 +1034,17 @@
       "price_currency": "USD"
     },
     {
+      "name": "Used 2022 Ford Escape SE",
+      "vin": "1FMCU9G60NUA84848",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/used/ce50d41d2e8d.html",
+      "year": 2022,
+      "make": "Ford",
+      "model": "Escape SE",
+      "condition": "used",
+      "price": 18222.0,
+      "price_currency": "USD"
+    },
+    {
       "name": "Used 2022 GMC Sierra 2500HD Denali",
       "vin": "1GT49REY6NF315965",
       "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/used/61589566aa7d.html",
@@ -743,15 +1056,13 @@
       "price_currency": "USD"
     },
     {
-      "name": "Used 2022 Jeep Grand Cherokee 4xe Summit",
-      "vin": "1C4RJYE69N8766964",
-      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/used/e81f80f91503.html",
+      "name": "Used 2022 Lexus IS IS 300",
+      "vin": "JTHD81F28N5048721",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/used/97a67c49c3ee.html",
       "year": 2022,
-      "make": "Jeep",
-      "model": "Grand Cherokee 4xe Summit",
-      "condition": "used",
-      "price": 37830.0,
-      "price_currency": "USD"
+      "make": "Lexus",
+      "model": "IS IS 300",
+      "condition": "used"
     },
     {
       "name": "Used 2022 Nissan Altima 2.5 SV",
@@ -762,6 +1073,17 @@
       "model": "Altima 2.5 SV",
       "condition": "used",
       "price": 18129.0,
+      "price_currency": "USD"
+    },
+    {
+      "name": "Used 2022 Nissan Frontier SV",
+      "vin": "1N6ED1EK0NN678376",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/used/7d8e1e5f43cc.html",
+      "year": 2022,
+      "make": "Nissan",
+      "model": "Frontier SV",
+      "condition": "used",
+      "price": 27359.0,
       "price_currency": "USD"
     },
     {
@@ -784,6 +1106,17 @@
       "model": "Frontier SV",
       "condition": "used",
       "price": 27925.0,
+      "price_currency": "USD"
+    },
+    {
+      "name": "Used 2022 Nissan Sentra SV",
+      "vin": "3N1AB8CV7NY294968",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/used/496182a693fb.html",
+      "year": 2022,
+      "make": "Nissan",
+      "model": "Sentra SV",
+      "condition": "used",
+      "price": 23484.0,
       "price_currency": "USD"
     },
     {
@@ -850,6 +1183,17 @@
       "model": "Colorado 4WD Z71",
       "condition": "used",
       "price": 38722.0,
+      "price_currency": "USD"
+    },
+    {
+      "name": "Used 2023 Ford Explorer ST",
+      "vin": "1FM5K8GC6PGB06870",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/used/92d695061680.html",
+      "year": 2023,
+      "make": "Ford",
+      "model": "Explorer ST",
+      "condition": "used",
+      "price": 42522.0,
       "price_currency": "USD"
     },
     {
@@ -959,7 +1303,7 @@
       "make": "Jeep",
       "model": "Grand Cherokee L Altitude",
       "condition": "used",
-      "price": 30555.0,
+      "price": 25688.0,
       "price_currency": "USD"
     },
     {
@@ -970,7 +1314,7 @@
       "make": "Jeep",
       "model": "Grand Cherokee L Limited",
       "condition": "used",
-      "price": 32079.0,
+      "price": 28758.0,
       "price_currency": "USD"
     },
     {
@@ -1003,7 +1347,7 @@
       "make": "Kia",
       "model": "Niro LX",
       "condition": "used",
-      "price": 11554.0,
+      "price": 11403.0,
       "price_currency": "USD"
     },
     {
@@ -1026,6 +1370,17 @@
       "model": "Rogue SV",
       "condition": "used",
       "price": 20223.0,
+      "price_currency": "USD"
+    },
+    {
+      "name": "Used 2023 Nissan Pathfinder Platinum",
+      "vin": "5N1DR3DG4PC257909",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/used/3e6b2b0b0bda.html",
+      "year": 2023,
+      "make": "Nissan",
+      "model": "Pathfinder Platinum",
+      "condition": "used",
+      "price": 29562.0,
       "price_currency": "USD"
     },
     {
@@ -1084,6 +1439,17 @@
       "price_currency": "USD"
     },
     {
+      "name": "Used 2023 Tesla Model 3 Long Range",
+      "vin": "5YJ3E1EB9PF695265",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/used/463ab5ae0cd5.html",
+      "year": 2023,
+      "make": "Tesla",
+      "model": "Model 3 Long Range",
+      "condition": "used",
+      "price": 36395.0,
+      "price_currency": "USD"
+    },
+    {
       "name": "Used 2023 Toyota Sienna XSE",
       "vin": "5TDDSKFC2PS094110",
       "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/used/64dd3c219223.html",
@@ -1117,6 +1483,28 @@
       "price_currency": "USD"
     },
     {
+      "name": "Used 2024 Chevrolet Silverado 2500HD Custom",
+      "vin": "1GC4YMEY3RF322982",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/used/e82109e97ee7.html",
+      "year": 2024,
+      "make": "Chevrolet",
+      "model": "Silverado 2500HD Custom",
+      "condition": "used",
+      "price": 50522.0,
+      "price_currency": "USD"
+    },
+    {
+      "name": "Used 2024 Chevrolet Colorado 4WD LT",
+      "vin": "1GCPTCEK3R1167929",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/used/ce1e59fa4ec0.html",
+      "year": 2024,
+      "make": "Chevrolet",
+      "model": "Colorado 4WD LT",
+      "condition": "used",
+      "price": 33490.0,
+      "price_currency": "USD"
+    },
+    {
       "name": "Used 2024 Chevrolet Traverse AWD Z71",
       "vin": "1GNEVJKS5RJ228635",
       "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/used/53d514a84e05.html",
@@ -1136,6 +1524,17 @@
       "model": "Tahoe Premier",
       "condition": "used",
       "price": 0.0,
+      "price_currency": "USD"
+    },
+    {
+      "name": "Used 2024 Chevrolet Silverado 1500 Custom",
+      "vin": "3GCPDBEK6RG231504",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/used/9ebd64f45f6e.html",
+      "year": 2024,
+      "make": "Chevrolet",
+      "model": "Silverado 1500 Custom",
+      "condition": "used",
+      "price": 34500.0,
       "price_currency": "USD"
     },
     {
@@ -1168,7 +1567,7 @@
       "make": "Dodge",
       "model": "Hornet R/T Plus",
       "condition": "used",
-      "price": 38140.0,
+      "price": 24195.0,
       "price_currency": "USD"
     },
     {
@@ -1183,15 +1582,13 @@
       "price_currency": "USD"
     },
     {
-      "name": "Used 2024 Ford Expedition XLT",
-      "vin": "1FMJU1J80REA24779",
-      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/used/f841cb9b0220.html",
+      "name": "Used 2024 Ford Bronco Big Bend",
+      "vin": "1FMDE7BH7RLA79124",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/used/8a15befa35a9.html",
       "year": 2024,
       "make": "Ford",
-      "model": "Expedition XLT",
-      "condition": "used",
-      "price": 0.0,
-      "price_currency": "USD"
+      "model": "Bronco Big Bend",
+      "condition": "used"
     },
     {
       "name": "Used 2024 Genesis G70 2.5T",
@@ -1213,6 +1610,17 @@
       "model": "HR-V Sport",
       "condition": "used",
       "price": 26749.0,
+      "price_currency": "USD"
+    },
+    {
+      "name": "Used 2024 Honda Passport Black Edition",
+      "vin": "5FNYF8H85RB023976",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/used/8fcd942bb3a0.html",
+      "year": 2024,
+      "make": "Honda",
+      "model": "Passport Black Edition",
+      "condition": "used",
+      "price": 37599.0,
       "price_currency": "USD"
     },
     {
@@ -1290,6 +1698,28 @@
       "model": "LEAF SV PLUS",
       "condition": "used",
       "price": 19517.0,
+      "price_currency": "USD"
+    },
+    {
+      "name": "Used 2024 Nissan LEAF SV PLUS",
+      "vin": "1N4CZ1CV9RC551142",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/used/9053582087c1.html",
+      "year": 2024,
+      "make": "Nissan",
+      "model": "LEAF SV PLUS",
+      "condition": "used",
+      "price": 18013.0,
+      "price_currency": "USD"
+    },
+    {
+      "name": "Used 2024 Nissan Titan PRO-4X",
+      "vin": "1N6AA1ED6RN107151",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/used/f75012744db8.html",
+      "year": 2024,
+      "make": "Nissan",
+      "model": "Titan PRO-4X",
+      "condition": "used",
+      "price": 45578.0,
       "price_currency": "USD"
     },
     {
@@ -1392,6 +1822,17 @@
       "price_currency": "USD"
     },
     {
+      "name": "Used 2024 Nissan Rogue Platinum",
+      "vin": "JN8BT3DD5RW451597",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/used/5b1c0e7b9fbd.html",
+      "year": 2024,
+      "make": "Nissan",
+      "model": "Rogue Platinum",
+      "condition": "used",
+      "price": 30790.0,
+      "price_currency": "USD"
+    },
+    {
       "name": "Used 2024 Polestar 2 Long Range Dual Motor",
       "vin": "YSMFD3KA2RL218284",
       "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/used/0d3edb17d616.html",
@@ -1403,14 +1844,14 @@
       "price_currency": "USD"
     },
     {
-      "name": "Used 2024 Polestar 2 Long Range Dual Motor",
+      "name": "Used 2024 Polestar 2 LONG RANGE DUAL MOTOR",
       "vin": "YSMFD3KA5RL238478",
       "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/used/2ebfd4f0aae2.html",
       "year": 2024,
       "make": "Polestar",
-      "model": "2 Long Range Dual Motor",
+      "model": "2 LONG RANGE DUAL MOTOR",
       "condition": "used",
-      "price": 0.0,
+      "price": 22256.0,
       "price_currency": "USD"
     },
     {
@@ -1422,6 +1863,17 @@
       "model": "1500 Laramie",
       "condition": "used",
       "price": 36722.0,
+      "price_currency": "USD"
+    },
+    {
+      "name": "Used 2024 Subaru Crosstrek Wilderness",
+      "vin": "4S4GUHU67R3770025",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/used/875bf7da7598.html",
+      "year": 2024,
+      "make": "Subaru",
+      "model": "Crosstrek Wilderness",
+      "condition": "used",
+      "price": 30494.0,
       "price_currency": "USD"
     },
     {
@@ -1480,6 +1932,17 @@
       "price_currency": "USD"
     },
     {
+      "name": "Used 2025 Chevrolet Silverado 2500HD LT",
+      "vin": "1GC1KNE78SF346122",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/used/fd9ffb9ea8d8.html",
+      "year": 2025,
+      "make": "Chevrolet",
+      "model": "Silverado 2500HD LT",
+      "condition": "used",
+      "price": 45722.0,
+      "price_currency": "USD"
+    },
+    {
       "name": "Used 2025 Chevrolet Silverado 2500HD LTZ",
       "vin": "1GC4KPEY4SF369382",
       "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/used/0459ab4e72a8.html",
@@ -1499,6 +1962,17 @@
       "model": "Colorado 4WD LT",
       "condition": "used",
       "price": 0.0,
+      "price_currency": "USD"
+    },
+    {
+      "name": "Used 2025 Chevrolet Colorado 4WD Z71",
+      "vin": "1GCPTDEK3S1179347",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/used/1d2402173c39.html",
+      "year": 2025,
+      "make": "Chevrolet",
+      "model": "Colorado 4WD Z71",
+      "condition": "used",
+      "price": 40622.0,
       "price_currency": "USD"
     },
     {
@@ -1678,6 +2152,17 @@
       "price_currency": "USD"
     },
     {
+      "name": "Used 2025 Ford F-150 XLT",
+      "vin": "1FTFW3L51SKD72861",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/used/3250f87bd31d.html",
+      "year": 2025,
+      "make": "Ford",
+      "model": "F-150 XLT",
+      "condition": "used",
+      "price": 38099.0,
+      "price_currency": "USD"
+    },
+    {
       "name": "Used 2025 Ford Maverick XL",
       "vin": "3FTTW8B38SRB31794",
       "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/used/7b00a5ec2385.html",
@@ -1690,13 +2175,13 @@
     },
     {
       "name": "Used 2025 GMC Sierra 1500 SLT",
-      "vin": "1GTUUDED1SZ250824",
-      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/used/308050beb22f.html",
+      "vin": "1GTUUDED1SZ193086",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/used/c924083065b3.html",
       "year": 2025,
       "make": "GMC",
       "model": "Sierra 1500 SLT",
       "condition": "used",
-      "price": 0.0,
+      "price": 37722.0,
       "price_currency": "USD"
     },
     {
@@ -1719,6 +2204,17 @@
       "model": "Odyssey EX-L",
       "condition": "used",
       "price": 29044.0,
+      "price_currency": "USD"
+    },
+    {
+      "name": "Used 2025 Hyundai Elantra SEL Convenience",
+      "vin": "KMHLS4DG4SU897661",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/used/0017f92cd760.html",
+      "year": 2025,
+      "make": "Hyundai",
+      "model": "Elantra SEL Convenience",
+      "condition": "used",
+      "price": 18998.0,
       "price_currency": "USD"
     },
     {
@@ -1887,6 +2383,17 @@
       "price_currency": "USD"
     },
     {
+      "name": "Used 2025 Mazda CX-5 2.5 S Preferred Package",
+      "vin": "JM3KFBCM1S0802049",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/used/637a42409d2a.html",
+      "year": 2025,
+      "make": "Mazda",
+      "model": "CX-5 2.5 S Preferred Package",
+      "condition": "used",
+      "price": 27197.0,
+      "price_currency": "USD"
+    },
+    {
       "name": "Used 2025 Mazda CX-5 2.5 S Premium Plus Package",
       "vin": "JM3KFBEM4S0806013",
       "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/used/4016a48d089f.html",
@@ -1917,6 +2424,28 @@
       "model": "LEAF S",
       "condition": "used",
       "price": 15373.0,
+      "price_currency": "USD"
+    },
+    {
+      "name": "Used 2025 Nissan LEAF SV PLUS",
+      "vin": "1N4CZ1CV4SC558134",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/used/35c569adfeda.html",
+      "year": 2025,
+      "make": "Nissan",
+      "model": "LEAF SV PLUS",
+      "condition": "used",
+      "price": 18460.0,
+      "price_currency": "USD"
+    },
+    {
+      "name": "Used 2025 Nissan LEAF SV PLUS",
+      "vin": "1N4CZ1CV6SC559429",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/used/9a4a809d2485.html",
+      "year": 2025,
+      "make": "Nissan",
+      "model": "LEAF SV PLUS",
+      "condition": "used",
+      "price": 18200.0,
       "price_currency": "USD"
     },
     {
@@ -1983,6 +2512,17 @@
       "model": "Rogue SV",
       "condition": "used",
       "price": 20168.0,
+      "price_currency": "USD"
+    },
+    {
+      "name": "Used 2025 Nissan Pathfinder Platinum",
+      "vin": "5N1DR3DJ0SC311002",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/used/807100009b98.html",
+      "year": 2025,
+      "make": "Nissan",
+      "model": "Pathfinder Platinum",
+      "condition": "used",
+      "price": 40101.0,
       "price_currency": "USD"
     },
     {
@@ -2071,6 +2611,17 @@
       "model": "4Runner SR5",
       "condition": "used",
       "price": 38071.0,
+      "price_currency": "USD"
+    },
+    {
+      "name": "Used 2025 Volkswagen Jetta SE",
+      "vin": "3VW7X7BU0SM077287",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/used/8f2ca53d844b.html",
+      "year": 2025,
+      "make": "Volkswagen",
+      "model": "Jetta SE",
+      "condition": "used",
+      "price": 19014.0,
       "price_currency": "USD"
     },
     {
@@ -2239,14 +2790,14 @@
       "price_currency": "USD"
     },
     {
-      "name": "Used 2026 Ford Escape ST-Line",
-      "vin": "1FMCU9MN7TUA31329",
-      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/used/cc98f291e19c.html",
+      "name": "Used 2026 GMC Sierra 3500HD AT4",
+      "vin": "1GT4UVEY6TF164260",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/used/b9b816b97fe8.html",
       "year": 2026,
-      "make": "Ford",
-      "model": "Escape ST-Line",
+      "make": "GMC",
+      "model": "Sierra 3500HD AT4",
       "condition": "used",
-      "price": 38596.0,
+      "price": 76780.0,
       "price_currency": "USD"
     },
     {
@@ -2951,6 +3502,28 @@
       "model": "Recon Moab",
       "condition": "new",
       "price": 70255.0,
+      "price_currency": "USD"
+    },
+    {
+      "name": "Used 2026 Nissan Frontier SV",
+      "vin": "1N6ED1EK0TN627330",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/used/850a5211d2f3.html",
+      "year": 2026,
+      "make": "Nissan",
+      "model": "Frontier SV",
+      "condition": "used",
+      "price": 31887.0,
+      "price_currency": "USD"
+    },
+    {
+      "name": "Used 2026 Nissan Frontier SV",
+      "vin": "1N6ED1EK4TN631431",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/used/c4cee87e7bb4.html",
+      "year": 2026,
+      "make": "Nissan",
+      "model": "Frontier SV",
+      "condition": "used",
+      "price": 31702.0,
       "price_currency": "USD"
     },
     {
