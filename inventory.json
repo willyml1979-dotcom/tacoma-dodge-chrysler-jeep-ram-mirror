@@ -1,7 +1,7 @@
 {
   "dealership": "Tacoma Dodge Chrysler Jeep Ram",
-  "generated_at": "2026-11-18T19:38:27",
-  "vehicle_count": 442,
+  "generated_at": "2026-12-10T05:30:10",
+  "vehicle_count": 483,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -1634,17 +1634,6 @@
       "price_currency": "USD"
     },
     {
-      "name": "New 2025 Dodge Charger Daytona R/T",
-      "vin": "2C3CDBCK5SR537177",
-      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/90a97d1d6d16.html",
-      "year": 2025,
-      "make": "Dodge",
-      "model": "Charger Daytona R/T",
-      "condition": "new",
-      "price": 61590.0,
-      "price_currency": "USD"
-    },
-    {
       "name": "Used 2025 Ford Escape Platinum",
       "vin": "1FMCU9JA4SUA90273",
       "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/used/6ed4ac21c544.html",
@@ -1733,17 +1722,6 @@
       "price_currency": "USD"
     },
     {
-      "name": "New 2025 JEEP GRAND CHEROKEE Laredo",
-      "vin": "1C4RJHAG4SC367872",
-      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/0bc490257bff.html",
-      "year": 2025,
-      "make": "JEEP",
-      "model": "GRAND CHEROKEE Laredo",
-      "condition": "new",
-      "price": 49400.0,
-      "price_currency": "USD"
-    },
-    {
       "name": "Used 2025 Jeep Grand Cherokee Summit",
       "vin": "1C4RJHEG0S8750530",
       "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/used/b069787f4293.html",
@@ -1777,6 +1755,17 @@
       "price_currency": "USD"
     },
     {
+      "name": "New 2025 Jeep Grand Cherokee Altitude X",
+      "vin": "1C4RJHAG4SC367872",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/238f80107e83.html",
+      "year": 2025,
+      "make": "Jeep",
+      "model": "Grand Cherokee Altitude X",
+      "condition": "new",
+      "price": 44600.0,
+      "price_currency": "USD"
+    },
+    {
       "name": "New 2025 Jeep Grand Cherokee Limited",
       "vin": "1C4RJHBG0S8768157",
       "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/92d94afb5021.html",
@@ -1788,17 +1777,6 @@
       "price_currency": "USD"
     },
     {
-      "name": "New 2025 Jeep Grand Cherokee Limited",
-      "vin": "1C4RJHBG2SC346730",
-      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/81ab9b0860d2.html",
-      "year": 2025,
-      "make": "Jeep",
-      "model": "Grand Cherokee Limited",
-      "condition": "new",
-      "price": 56085.0,
-      "price_currency": "USD"
-    },
-    {
       "name": "New 2025 Jeep Grand Cherokee Summit Reserve",
       "vin": "1C4RJHEGXS8632002",
       "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/6bf14932ae31.html",
@@ -1806,7 +1784,7 @@
       "make": "Jeep",
       "model": "Grand Cherokee Summit Reserve",
       "condition": "new",
-      "price": 74645.0,
+      "price": 69845.0,
       "price_currency": "USD"
     },
     {
@@ -1873,17 +1851,6 @@
       "model": "Gladiator Rubicon",
       "condition": "new",
       "price": 59300.0,
-      "price_currency": "USD"
-    },
-    {
-      "name": "New 2025 Jeep Gladiator Rubicon",
-      "vin": "1C6RJTBGXSL545597",
-      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/6d84e9efc3f9.html",
-      "year": 2025,
-      "make": "Jeep",
-      "model": "Gladiator Rubicon",
-      "condition": "new",
-      "price": 60990.0,
       "price_currency": "USD"
     },
     {
@@ -2016,17 +1983,6 @@
       "model": "Rogue SV",
       "condition": "used",
       "price": 20168.0,
-      "price_currency": "USD"
-    },
-    {
-      "name": "New 2025 RAM 5500 Chassis Cab Tradesman",
-      "vin": "3C7WRNFL1SG585851",
-      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/f573a90c1985.html",
-      "year": 2025,
-      "make": "RAM",
-      "model": "5500 Chassis Cab Tradesman",
-      "condition": "new",
-      "price": 79065.0,
       "price_currency": "USD"
     },
     {
@@ -2195,28 +2151,6 @@
       "price_currency": "USD"
     },
     {
-      "name": "New 2026 Dodge Durango GT Plus",
-      "vin": "1C4RDJDG7TC297070",
-      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/b307b4939c63.html",
-      "year": 2026,
-      "make": "Dodge",
-      "model": "Durango GT Plus",
-      "condition": "new",
-      "price": 47590.0,
-      "price_currency": "USD"
-    },
-    {
-      "name": "New 2026 Dodge Durango GT HEMI V8",
-      "vin": "1C4SDJCT5TC295060",
-      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/b67364d3a635.html",
-      "year": 2026,
-      "make": "Dodge",
-      "model": "Durango GT HEMI V8",
-      "condition": "new",
-      "price": 45895.0,
-      "price_currency": "USD"
-    },
-    {
       "name": "New 2026 Dodge Durango GT Plus HEMI V8",
       "vin": "1C4SDJCT5TC295835",
       "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/98d0e6ca70c7.html",
@@ -2225,17 +2159,6 @@
       "model": "Durango GT Plus HEMI V8",
       "condition": "new",
       "price": 51540.0,
-      "price_currency": "USD"
-    },
-    {
-      "name": "New 2026 Dodge Durango GT Plus HEMI V8",
-      "vin": "1C4SDJCT8TC277796",
-      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/598f06c55441.html",
-      "year": 2026,
-      "make": "Dodge",
-      "model": "Durango GT Plus HEMI V8",
-      "condition": "new",
-      "price": 49865.0,
       "price_currency": "USD"
     },
     {
@@ -2258,6 +2181,17 @@
       "model": "Durango GT Plus HEMI V8",
       "condition": "new",
       "price": 51540.0,
+      "price_currency": "USD"
+    },
+    {
+      "name": "New 2026 Dodge Charger Scat Pack Plus",
+      "vin": "2C3CDAMP1TR224410",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/e02bf9bb48fd.html",
+      "year": 2026,
+      "make": "Dodge",
+      "model": "Charger Scat Pack Plus",
+      "condition": "new",
+      "price": 59934.0,
       "price_currency": "USD"
     },
     {
@@ -2305,17 +2239,6 @@
       "price_currency": "USD"
     },
     {
-      "name": "New 2026 Dodge Charger Daytona Scat Pack",
-      "vin": "2C3CDBDK0TR167935",
-      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/27a8401e472d.html",
-      "year": 2026,
-      "make": "Dodge",
-      "model": "Charger Daytona Scat Pack",
-      "condition": "new",
-      "price": 68375.0,
-      "price_currency": "USD"
-    },
-    {
       "name": "Used 2026 Ford Escape ST-Line",
       "vin": "1FMCU9MN7TUA31329",
       "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/used/cc98f291e19c.html",
@@ -2346,17 +2269,6 @@
       "model": "Wrangler Sport S",
       "condition": "new",
       "price": 47690.0,
-      "price_currency": "USD"
-    },
-    {
-      "name": "New 2026 Jeep Wrangler Sport",
-      "vin": "1C4PJXDG5TW279474",
-      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/25b5144a9c88.html",
-      "year": 2026,
-      "make": "Jeep",
-      "model": "Wrangler Sport",
-      "condition": "new",
-      "price": 47640.0,
       "price_currency": "USD"
     },
     {
@@ -2471,24 +2383,13 @@
     },
     {
       "name": "New 2026 Jeep Grand Cherokee Limited",
-      "vin": "1C4RJHBR0TC224323",
-      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/89185ea1a0c8.html",
-      "year": 2026,
-      "make": "Jeep",
-      "model": "Grand Cherokee Limited",
-      "condition": "new",
-      "price": 51525.0,
-      "price_currency": "USD"
-    },
-    {
-      "name": "New 2026 Jeep Grand Cherokee Limited",
       "vin": "1C4RJHBR2TC224324",
       "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/ac7bac8f5731.html",
       "year": 2026,
       "make": "Jeep",
       "model": "Grand Cherokee Limited",
       "condition": "new",
-      "price": 50930.0,
+      "price": 40955.0,
       "price_currency": "USD"
     },
     {
@@ -2499,7 +2400,7 @@
       "make": "Jeep",
       "model": "Grand Cherokee Limited",
       "condition": "new",
-      "price": 50580.0,
+      "price": 40624.0,
       "price_currency": "USD"
     },
     {
@@ -2510,7 +2411,7 @@
       "make": "Jeep",
       "model": "Grand Cherokee Limited",
       "condition": "new",
-      "price": 53025.0,
+      "price": 45795.0,
       "price_currency": "USD"
     },
     {
@@ -2521,7 +2422,7 @@
       "make": "Jeep",
       "model": "Grand Cherokee Summit",
       "condition": "new",
-      "price": 68275.0,
+      "price": 61379.0,
       "price_currency": "USD"
     },
     {
@@ -2532,7 +2433,7 @@
       "make": "Jeep",
       "model": "Grand Cherokee Summit",
       "condition": "new",
-      "price": 68275.0,
+      "price": 62994.0,
       "price_currency": "USD"
     },
     {
@@ -2543,7 +2444,7 @@
       "make": "Jeep",
       "model": "Grand Cherokee L Laredo",
       "condition": "new",
-      "price": 46035.0,
+      "price": 37043.0,
       "price_currency": "USD"
     },
     {
@@ -2764,17 +2665,6 @@
       "model": "Gladiator Sport S",
       "condition": "new",
       "price": 52025.0,
-      "price_currency": "USD"
-    },
-    {
-      "name": "New 2026 Jeep Gladiator Sport",
-      "vin": "1C6PJTAG5TL186198",
-      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/5a129bbb643e.html",
-      "year": 2026,
-      "make": "Jeep",
-      "model": "Gladiator Sport",
-      "condition": "new",
-      "price": 45900.0,
       "price_currency": "USD"
     },
     {
@@ -3043,6 +2933,17 @@
     },
     {
       "name": "New 2026 Jeep Recon Moab",
+      "vin": "3C4RJACK9TT216816",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/6e7e090aff2a.html",
+      "year": 2026,
+      "make": "Jeep",
+      "model": "Recon Moab",
+      "condition": "new",
+      "price": 71350.0,
+      "price_currency": "USD"
+    },
+    {
+      "name": "New 2026 Jeep Recon Moab",
       "vin": "3C4RJACKXTT214928",
       "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/aa0a867a4201.html",
       "year": 2026,
@@ -3119,17 +3020,6 @@
       "price_currency": "USD"
     },
     {
-      "name": "New 2026 RAM 1500 Laramie",
-      "vin": "1C6SRFJP4TN387437",
-      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/1fddddea2eb6.html",
-      "year": 2026,
-      "make": "RAM",
-      "model": "1500 Laramie",
-      "condition": "new",
-      "price": 72960.0,
-      "price_currency": "USD"
-    },
-    {
       "name": "New 2026 RAM 1500 Big Horn",
       "vin": "1C6SRFMPXTN214792",
       "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/473c981ef785.html",
@@ -3138,6 +3028,17 @@
       "model": "1500 Big Horn",
       "condition": "new",
       "price": 64075.0,
+      "price_currency": "USD"
+    },
+    {
+      "name": "New 2026 RAM 1500 Laramie",
+      "vin": "1C6SRFRP1TN293990",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/cb659acc1ff9.html",
+      "year": 2026,
+      "make": "RAM",
+      "model": "1500 Laramie",
+      "condition": "new",
+      "price": 59078.0,
       "price_currency": "USD"
     },
     {
@@ -3175,17 +3076,6 @@
     },
     {
       "name": "New 2026 RAM 2500 Laramie",
-      "vin": "3C63R5KL7TG307972",
-      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/bba5c24a2776.html",
-      "year": 2026,
-      "make": "RAM",
-      "model": "2500 Laramie",
-      "condition": "new",
-      "price": 87910.0,
-      "price_currency": "USD"
-    },
-    {
-      "name": "New 2026 RAM 2500 Laramie",
       "vin": "3C63R5KL9TG307973",
       "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/3a2cc5f51b67.html",
       "year": 2026,
@@ -3197,6 +3087,28 @@
     },
     {
       "name": "New 2026 RAM ProMaster Cargo Van Tradesman",
+      "vin": "3C6LRVDG0TE185886",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/886694c50485.html",
+      "year": 2026,
+      "make": "RAM",
+      "model": "ProMaster Cargo Van Tradesman",
+      "condition": "new",
+      "price": 51680.0,
+      "price_currency": "USD"
+    },
+    {
+      "name": "New 2026 RAM ProMaster Cargo Van Tradesman",
+      "vin": "3C6LRVDG2TE185887",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/fb29f28de352.html",
+      "year": 2026,
+      "make": "RAM",
+      "model": "ProMaster Cargo Van Tradesman",
+      "condition": "new",
+      "price": 51680.0,
+      "price_currency": "USD"
+    },
+    {
+      "name": "New 2026 RAM ProMaster Cargo Van Tradesman",
       "vin": "3C6LRVDG5TE185883",
       "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/c575f428497b.html",
       "year": 2026,
@@ -3204,6 +3116,28 @@
       "model": "ProMaster Cargo Van Tradesman",
       "condition": "new",
       "price": 56180.0,
+      "price_currency": "USD"
+    },
+    {
+      "name": "New 2026 RAM ProMaster Cargo Van Tradesman",
+      "vin": "3C6LRVDG7TE185884",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/420158510111.html",
+      "year": 2026,
+      "make": "RAM",
+      "model": "ProMaster Cargo Van Tradesman",
+      "condition": "new",
+      "price": 50825.0,
+      "price_currency": "USD"
+    },
+    {
+      "name": "New 2026 RAM ProMaster Cargo Van Tradesman",
+      "vin": "3C6LRVNG9TE198201",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/26cfae76a7f4.html",
+      "year": 2026,
+      "make": "RAM",
+      "model": "ProMaster Cargo Van Tradesman",
+      "condition": "new",
+      "price": 44934.0,
       "price_currency": "USD"
     },
     {
@@ -3252,17 +3186,6 @@
     },
     {
       "name": "New 2026 RAM 1500 Big Horn",
-      "vin": "3C6SRFFP0T4177811",
-      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/d1830c1db5f7.html",
-      "year": 2026,
-      "make": "RAM",
-      "model": "1500 Big Horn",
-      "condition": "new",
-      "price": 63670.0,
-      "price_currency": "USD"
-    },
-    {
-      "name": "New 2026 RAM 1500 Big Horn",
       "vin": "3C6SRFFP3T4180427",
       "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/93fcc9026136.html",
       "year": 2026,
@@ -3270,17 +3193,6 @@
       "model": "1500 Big Horn",
       "condition": "new",
       "price": 64060.0,
-      "price_currency": "USD"
-    },
-    {
-      "name": "New 2026 RAM 1500 Big Horn",
-      "vin": "3C6SRFFP5T4180428",
-      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/98d7b78c3a9b.html",
-      "year": 2026,
-      "make": "RAM",
-      "model": "1500 Big Horn",
-      "condition": "new",
-      "price": 64355.0,
       "price_currency": "USD"
     },
     {
@@ -3303,17 +3215,6 @@
       "model": "1500 Big Horn",
       "condition": "new",
       "price": 64555.0,
-      "price_currency": "USD"
-    },
-    {
-      "name": "New 2026 RAM 1500 Warlock",
-      "vin": "3C6SRFGP9T4178826",
-      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/63642f5c851d.html",
-      "year": 2026,
-      "make": "RAM",
-      "model": "1500 Warlock",
-      "condition": "new",
-      "price": 57450.0,
       "price_currency": "USD"
     },
     {
@@ -3372,17 +3273,6 @@
       "price_currency": "USD"
     },
     {
-      "name": "New 2026 RAM 3500 Chassis Cab Tradesman",
-      "vin": "3C7WRTCL8TG359378",
-      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/2b23accc8b89.html",
-      "year": 2026,
-      "make": "RAM",
-      "model": "3500 Chassis Cab Tradesman",
-      "condition": "new",
-      "price": 73615.0,
-      "price_currency": "USD"
-    },
-    {
       "name": "New 2027 Chrysler Pacifica Select",
       "vin": "2C4RC1BG2VR558220",
       "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/dab38fb028e8.html",
@@ -3405,6 +3295,17 @@
       "price_currency": "USD"
     },
     {
+      "name": "New 2027 Chrysler Pacifica Select",
+      "vin": "2C4RC1BG6VR625966",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/c378d3804cd9.html",
+      "year": 2027,
+      "make": "Chrysler",
+      "model": "Pacifica Select",
+      "condition": "new",
+      "price": 45098.0,
+      "price_currency": "USD"
+    },
+    {
       "name": "New 2027 Chrysler Pacifica Limited",
       "vin": "2C4RC1GG6VR574395",
       "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/b32a26d1f6c3.html",
@@ -3413,6 +3314,72 @@
       "model": "Pacifica Limited",
       "condition": "new",
       "price": 50385.0,
+      "price_currency": "USD"
+    },
+    {
+      "name": "New 2027 Chrysler Pacifica Pinnacle",
+      "vin": "2C4RC1PG7VR637438",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/a27fd08c0e55.html",
+      "year": 2027,
+      "make": "Chrysler",
+      "model": "Pacifica Pinnacle",
+      "condition": "new",
+      "price": 54813.0,
+      "price_currency": "USD"
+    },
+    {
+      "name": "New 2027 Chrysler Pacifica Select",
+      "vin": "2C4RC3BG0VR644654",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/4d7c0410aff1.html",
+      "year": 2027,
+      "make": "Chrysler",
+      "model": "Pacifica Select",
+      "condition": "new",
+      "price": 46042.0,
+      "price_currency": "USD"
+    },
+    {
+      "name": "New 2027 Chrysler Pacifica Select",
+      "vin": "2C4RC3BG4VR644592",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/8609add1a0a5.html",
+      "year": 2027,
+      "make": "Chrysler",
+      "model": "Pacifica Select",
+      "condition": "new",
+      "price": 52325.0,
+      "price_currency": "USD"
+    },
+    {
+      "name": "New 2027 Chrysler Pacifica Select",
+      "vin": "2C4RC3BG9VR644653",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/fe6fe7208a4a.html",
+      "year": 2027,
+      "make": "Chrysler",
+      "model": "Pacifica Select",
+      "condition": "new",
+      "price": 45619.0,
+      "price_currency": "USD"
+    },
+    {
+      "name": "New 2027 Chrysler Pacifica Limited",
+      "vin": "2C4RC3GG5VR644593",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/77a16fce4148.html",
+      "year": 2027,
+      "make": "Chrysler",
+      "model": "Pacifica Limited",
+      "condition": "new",
+      "price": 52048.0,
+      "price_currency": "USD"
+    },
+    {
+      "name": "New 2027 Chrysler Pacifica Limited",
+      "vin": "2C4RC3GG6VR626197",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/c9d548bf7252.html",
+      "year": 2027,
+      "make": "Chrysler",
+      "model": "Pacifica Limited",
+      "condition": "new",
+      "price": 53340.0,
       "price_currency": "USD"
     },
     {
@@ -3526,14 +3493,14 @@
       "price_currency": "USD"
     },
     {
-      "name": "New 2027 Dodge Durango GT Plus HEMI",
-      "vin": "1C4SDJCTXVC572921",
-      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/9f7f761ddff0.html",
+      "name": "New 2027 Dodge Charger Scat Pack Plus",
+      "vin": "2C3CDAMP2VR626407",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/197fbc649643.html",
       "year": 2027,
       "make": "Dodge",
-      "model": "Durango GT Plus HEMI",
+      "model": "Charger Scat Pack Plus",
       "condition": "new",
-      "price": 52110.0,
+      "price": 72055.0,
       "price_currency": "USD"
     },
     {
@@ -3545,6 +3512,17 @@
       "model": "Charger R/T",
       "condition": "new",
       "price": 57575.0,
+      "price_currency": "USD"
+    },
+    {
+      "name": "New 2027 Dodge Charger R/T",
+      "vin": "2C3CDANP2VR625210",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/92aae150bd02.html",
+      "year": 2027,
+      "make": "Dodge",
+      "model": "Charger R/T",
+      "condition": "new",
+      "price": 57175.0,
       "price_currency": "USD"
     },
     {
@@ -3594,12 +3572,12 @@
     {
       "name": "New 2027 Jeep Wrangler Sport S",
       "vin": "1C4PJXDG0VW611288",
-      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/2a0bec03c512.html",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/7cd85e0693a2.html",
       "year": 2027,
       "make": "Jeep",
       "model": "Wrangler Sport S",
       "condition": "new",
-      "price": 53185.0,
+      "price": 49392.0,
       "price_currency": "USD"
     },
     {
@@ -3611,6 +3589,17 @@
       "model": "Wrangler Sport",
       "condition": "new",
       "price": 47990.0,
+      "price_currency": "USD"
+    },
+    {
+      "name": "New 2027 Jeep Wrangler Sport S",
+      "vin": "1C4PJXDG1VW621702",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/ddd2fb419de2.html",
+      "year": 2027,
+      "make": "Jeep",
+      "model": "Wrangler Sport S",
+      "condition": "new",
+      "price": 51241.0,
       "price_currency": "USD"
     },
     {
@@ -3638,12 +3627,23 @@
     {
       "name": "New 2027 Jeep Wrangler Sport S",
       "vin": "1C4PJXDG3VW611284",
-      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/bfaaf49f1f34.html",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/f4a81acbbb2f.html",
       "year": 2027,
       "make": "Jeep",
       "model": "Wrangler Sport S",
       "condition": "new",
-      "price": 52985.0,
+      "price": 49221.0,
+      "price_currency": "USD"
+    },
+    {
+      "name": "New 2027 Jeep Wrangler Sport S",
+      "vin": "1C4PJXDG3VW621703",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/4ed246383b5d.html",
+      "year": 2027,
+      "make": "Jeep",
+      "model": "Wrangler Sport S",
+      "condition": "new",
+      "price": 50732.0,
       "price_currency": "USD"
     },
     {
@@ -3660,12 +3660,23 @@
     {
       "name": "New 2027 Jeep Wrangler Sport S",
       "vin": "1C4PJXDG5VW611285",
-      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/6250e3ff5a05.html",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/745300f9d898.html",
       "year": 2027,
       "make": "Jeep",
       "model": "Wrangler Sport S",
       "condition": "new",
-      "price": 52985.0,
+      "price": 49221.0,
+      "price_currency": "USD"
+    },
+    {
+      "name": "New 2027 Jeep Wrangler Sport S",
+      "vin": "1C4PJXDG5VW621699",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/dce0cb79ca34.html",
+      "year": 2027,
+      "make": "Jeep",
+      "model": "Wrangler Sport S",
+      "condition": "new",
+      "price": 51241.0,
       "price_currency": "USD"
     },
     {
@@ -3682,12 +3693,12 @@
     {
       "name": "New 2027 Jeep Wrangler Sport S",
       "vin": "1C4PJXDG7VW611286",
-      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/66e142a1cd60.html",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/91f62ccdd72a.html",
       "year": 2027,
       "make": "Jeep",
       "model": "Wrangler Sport S",
       "condition": "new",
-      "price": 52390.0,
+      "price": 48712.0,
       "price_currency": "USD"
     },
     {
@@ -3714,13 +3725,24 @@
     },
     {
       "name": "New 2027 Jeep Wrangler Sport S",
-      "vin": "1C4PJXDG9VW611287",
-      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/55e737058d61.html",
+      "vin": "1C4PJXDG8VW621700",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/ec34ac3263ce.html",
       "year": 2027,
       "make": "Jeep",
       "model": "Wrangler Sport S",
       "condition": "new",
-      "price": 52985.0,
+      "price": 50732.0,
+      "price_currency": "USD"
+    },
+    {
+      "name": "New 2027 Jeep Wrangler Sport S",
+      "vin": "1C4PJXDG9VW611287",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/1a9e0fa897db.html",
+      "year": 2027,
+      "make": "Jeep",
+      "model": "Wrangler Sport S",
+      "condition": "new",
+      "price": 49221.0,
       "price_currency": "USD"
     },
     {
@@ -3732,6 +3754,17 @@
       "model": "Wrangler Sport",
       "condition": "new",
       "price": 48930.0,
+      "price_currency": "USD"
+    },
+    {
+      "name": "New 2027 Jeep Wrangler Sport S",
+      "vin": "1C4PJXDGXVW621701",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/7cefeb675a15.html",
+      "year": 2027,
+      "make": "Jeep",
+      "model": "Wrangler Sport S",
+      "condition": "new",
+      "price": 51241.0,
       "price_currency": "USD"
     },
     {
@@ -3874,7 +3907,7 @@
       "make": "Jeep",
       "model": "Grand Cherokee Limited",
       "condition": "new",
-      "price": 53665.0,
+      "price": 50391.0,
       "price_currency": "USD"
     },
     {
@@ -3885,18 +3918,7 @@
       "make": "Jeep",
       "model": "Grand Cherokee Limited",
       "condition": "new",
-      "price": 53070.0,
-      "price_currency": "USD"
-    },
-    {
-      "name": "New 2027 Jeep Grand Cherokee Limited Reserve",
-      "vin": "1C4RJHBR6V8152310",
-      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/ebb22210ccd6.html",
-      "year": 2027,
-      "make": "Jeep",
-      "model": "Grand Cherokee Limited Reserve",
-      "condition": "new",
-      "price": 56665.0,
+      "price": 49882.0,
       "price_currency": "USD"
     },
     {
@@ -3907,7 +3929,7 @@
       "make": "Jeep",
       "model": "Grand Cherokee Limited",
       "condition": "new",
-      "price": 53070.0,
+      "price": 49882.0,
       "price_currency": "USD"
     },
     {
@@ -3918,7 +3940,7 @@
       "make": "Jeep",
       "model": "Grand Cherokee Limited Reserve",
       "condition": "new",
-      "price": 56665.0,
+      "price": 52956.0,
       "price_currency": "USD"
     },
     {
@@ -3929,7 +3951,7 @@
       "make": "Jeep",
       "model": "Grand Cherokee Limited",
       "condition": "new",
-      "price": 53835.0,
+      "price": 50548.0,
       "price_currency": "USD"
     },
     {
@@ -3940,7 +3962,7 @@
       "make": "Jeep",
       "model": "Grand Cherokee Limited Reserve",
       "condition": "new",
-      "price": 56070.0,
+      "price": 51447.0,
       "price_currency": "USD"
     },
     {
@@ -3951,18 +3973,40 @@
       "make": "Jeep",
       "model": "Grand Cherokee Limited Reserve",
       "condition": "new",
-      "price": 56665.0,
+      "price": 51956.0,
+      "price_currency": "USD"
+    },
+    {
+      "name": "New 2027 Jeep Grand Cherokee Trailhawk",
+      "vin": "1C4RJHCR2V8185870",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/432d6e848bdd.html",
+      "year": 2027,
+      "make": "Jeep",
+      "model": "Grand Cherokee Trailhawk",
+      "condition": "new",
+      "price": 54655.0,
       "price_currency": "USD"
     },
     {
       "name": "New 2027 Jeep Grand Cherokee Trailhawk",
       "vin": "1C4RJHCR3V8175591",
-      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/053c045e5821.html",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/f2308b699c56.html",
       "year": 2027,
       "make": "Jeep",
       "model": "Grand Cherokee Trailhawk",
       "condition": "new",
-      "price": 57520.0,
+      "price": 54146.0,
+      "price_currency": "USD"
+    },
+    {
+      "name": "New 2027 Jeep Grand Cherokee Trailhawk",
+      "vin": "1C4RJHCR5V8180176",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/e1bff42831be.html",
+      "year": 2027,
+      "make": "Jeep",
+      "model": "Grand Cherokee Trailhawk",
+      "condition": "new",
+      "price": 53149.0,
       "price_currency": "USD"
     },
     {
@@ -3973,7 +4017,7 @@
       "make": "Jeep",
       "model": "Grand Cherokee Summit",
       "condition": "new",
-      "price": 66740.0,
+      "price": 61920.0,
       "price_currency": "USD"
     },
     {
@@ -4065,6 +4109,17 @@
       "price_currency": "USD"
     },
     {
+      "name": "New 2027 Jeep Grand Cherokee Summit",
+      "vin": "1C4RJKER2V8194420",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/a4074f6dfb30.html",
+      "year": 2027,
+      "make": "Jeep",
+      "model": "Grand Cherokee Summit",
+      "condition": "new",
+      "price": 70440.0,
+      "price_currency": "USD"
+    },
+    {
       "name": "New 2027 Jeep Grand Cherokee L Summit",
       "vin": "1C4RJKER3V8162687",
       "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/ef31ef37be14.html",
@@ -4073,6 +4128,17 @@
       "model": "Grand Cherokee L Summit",
       "condition": "new",
       "price": 70010.0,
+      "price_currency": "USD"
+    },
+    {
+      "name": "New 2027 Jeep Grand Cherokee L Summit",
+      "vin": "1C4RJKER6V8178981",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/69abcbb76c6b.html",
+      "year": 2027,
+      "make": "Jeep",
+      "model": "Grand Cherokee L Summit",
+      "condition": "new",
+      "price": 63345.0,
       "price_currency": "USD"
     },
     {
@@ -4175,6 +4241,28 @@
       "price_currency": "USD"
     },
     {
+      "name": "New 2027 Jeep Grand Wagoneer Summit Reserve",
+      "vin": "1C4SJVEP3VS560440",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/38916f76617e.html",
+      "year": 2027,
+      "make": "Jeep",
+      "model": "Grand Wagoneer Summit Reserve",
+      "condition": "new",
+      "price": 108080.0,
+      "price_currency": "USD"
+    },
+    {
+      "name": "New 2027 Jeep Gladiator Sahara",
+      "vin": "1C6PJTFG2VL559581",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/e75a98857030.html",
+      "year": 2027,
+      "make": "Jeep",
+      "model": "Gladiator Sahara",
+      "condition": "new",
+      "price": 51529.0,
+      "price_currency": "USD"
+    },
+    {
       "name": "New 2027 Jeep Gladiator Rubicon X",
       "vin": "1C6RJTBG0VL554703",
       "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/b4127cd53ba0.html",
@@ -4194,6 +4282,72 @@
       "model": "Gladiator Rubicon X",
       "condition": "new",
       "price": 68410.0,
+      "price_currency": "USD"
+    },
+    {
+      "name": "New 2027 Jeep Gladiator Mojave",
+      "vin": "1C6RJTEG1VL561428",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/658437d639b2.html",
+      "year": 2027,
+      "make": "Jeep",
+      "model": "Gladiator Mojave",
+      "condition": "new",
+      "price": 61446.0,
+      "price_currency": "USD"
+    },
+    {
+      "name": "New 2027 Jeep Gladiator Mojave X",
+      "vin": "1C6RJTEG3VL556327",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/a499fcb126b9.html",
+      "year": 2027,
+      "make": "Jeep",
+      "model": "Gladiator Mojave X",
+      "condition": "new",
+      "price": 61045.0,
+      "price_currency": "USD"
+    },
+    {
+      "name": "New 2027 Jeep Gladiator Mojave",
+      "vin": "1C6RJTEG3VL561429",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/cef832517bdc.html",
+      "year": 2027,
+      "make": "Jeep",
+      "model": "Gladiator Mojave",
+      "condition": "new",
+      "price": 61446.0,
+      "price_currency": "USD"
+    },
+    {
+      "name": "New 2027 Jeep Gladiator Mojave",
+      "vin": "1C6RJTEGXVL561430",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/93e996e3c676.html",
+      "year": 2027,
+      "make": "Jeep",
+      "model": "Gladiator Mojave",
+      "condition": "new",
+      "price": 61446.0,
+      "price_currency": "USD"
+    },
+    {
+      "name": "New 2027 Jeep Cherokee Laredo",
+      "vin": "3C4PJMB22VT553633",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/88f5aa0f226a.html",
+      "year": 2027,
+      "make": "Jeep",
+      "model": "Cherokee Laredo",
+      "condition": "new",
+      "price": 40920.0,
+      "price_currency": "USD"
+    },
+    {
+      "name": "New 2027 RAM 1500 Big Horn",
+      "vin": "1C6SRFFP7VN648068",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/71d78ec0698d.html",
+      "year": 2027,
+      "make": "RAM",
+      "model": "1500 Big Horn",
+      "condition": "new",
+      "price": 58914.0,
       "price_currency": "USD"
     },
     {
@@ -4384,6 +4538,17 @@
       "price_currency": "USD"
     },
     {
+      "name": "New 2027 RAM 1500 Warlock",
+      "vin": "1C6SRFGT9VN612068",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/1b959f6a4a87.html",
+      "year": 2027,
+      "make": "RAM",
+      "model": "1500 Warlock",
+      "condition": "new",
+      "price": 54202.0,
+      "price_currency": "USD"
+    },
+    {
       "name": "New 2027 RAM 1500 Express",
       "vin": "1C6SRFGTXVN582773",
       "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/f2f89fd9539a.html",
@@ -4392,6 +4557,17 @@
       "model": "1500 Express",
       "condition": "new",
       "price": 58620.0,
+      "price_currency": "USD"
+    },
+    {
+      "name": "New 2027 RAM 1500 Laramie",
+      "vin": "1C6SRFJP1VN648073",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/1e0e92a9a937.html",
+      "year": 2027,
+      "make": "RAM",
+      "model": "1500 Laramie",
+      "condition": "new",
+      "price": 64913.0,
       "price_currency": "USD"
     },
     {
@@ -4440,6 +4616,17 @@
     },
     {
       "name": "New 2027 RAM 1500 Laramie",
+      "vin": "1C6SRFJT9VN624374",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/9b144c0a63f5.html",
+      "year": 2027,
+      "make": "RAM",
+      "model": "1500 Laramie",
+      "condition": "new",
+      "price": 66643.0,
+      "price_currency": "USD"
+    },
+    {
+      "name": "New 2027 RAM 1500 Laramie",
       "vin": "1C6SRFJTXVN592678",
       "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/95ae602143a3.html",
       "year": 2027,
@@ -4447,6 +4634,17 @@
       "model": "1500 Laramie",
       "condition": "new",
       "price": 77465.0,
+      "price_currency": "USD"
+    },
+    {
+      "name": "New 2027 RAM 1500 Tungsten",
+      "vin": "1C6SRFKP9VN602991",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/a6dd7d4d4164.html",
+      "year": 2027,
+      "make": "RAM",
+      "model": "1500 Tungsten",
+      "condition": "new",
+      "price": 84969.0,
       "price_currency": "USD"
     },
     {
@@ -4483,25 +4681,69 @@
       "price_currency": "USD"
     },
     {
-      "name": "New 2027 RAM 1500 TRX",
-      "vin": "1C6SRFU98VN641201",
-      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/45af6b611749.html",
+      "name": "New 2027 RAM 1500 Rebel",
+      "vin": "1C6SRFLT6VN648046",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/fd8828c770c0.html",
       "year": 2027,
       "make": "RAM",
-      "model": "1500 TRX",
+      "model": "1500 Rebel",
       "condition": "new",
-      "price": 106325.0,
+      "price": 68575.0,
       "price_currency": "USD"
     },
     {
-      "name": "New 2027 RAM 1500 TRX",
-      "vin": "1C6SRFU9XVN641202",
-      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/b64c0febce45.html",
+      "name": "New 2027 RAM 1500 Rebel",
+      "vin": "1C6SRFLT7VN624368",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/97b7e30d9489.html",
       "year": 2027,
       "make": "RAM",
-      "model": "1500 TRX",
+      "model": "1500 Rebel",
       "condition": "new",
-      "price": 106770.0,
+      "price": 63694.0,
+      "price_currency": "USD"
+    },
+    {
+      "name": "New 2027 RAM 1500 Rebel",
+      "vin": "1C6SRFLT8VN648047",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/852d16fd3296.html",
+      "year": 2027,
+      "make": "RAM",
+      "model": "1500 Rebel",
+      "condition": "new",
+      "price": 68575.0,
+      "price_currency": "USD"
+    },
+    {
+      "name": "New 2027 RAM 1500 TRX SRT",
+      "vin": "1C6SRFU92VN611885",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/b3fe713c577f.html",
+      "year": 2027,
+      "make": "RAM",
+      "model": "1500 TRX SRT",
+      "condition": "new",
+      "price": 106820.0,
+      "price_currency": "USD"
+    },
+    {
+      "name": "New 2027 RAM 1500 TRX SRT",
+      "vin": "1C6SRFU98VN641201",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/f07f45c64568.html",
+      "year": 2027,
+      "make": "RAM",
+      "model": "1500 TRX SRT",
+      "condition": "new",
+      "price": 106525.0,
+      "price_currency": "USD"
+    },
+    {
+      "name": "New 2027 RAM 1500 TRX SRT",
+      "vin": "1C6SRFU9XVN641202",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/a1a6234e74af.html",
+      "year": 2027,
+      "make": "RAM",
+      "model": "1500 TRX SRT",
+      "condition": "new",
+      "price": 106970.0,
       "price_currency": "USD"
     },
     {
@@ -4539,6 +4781,50 @@
     },
     {
       "name": "New 2027 RAM 2500 Big Horn",
+      "vin": "3C63R5DL1VG444776",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/470d678cc9b2.html",
+      "year": 2027,
+      "make": "RAM",
+      "model": "2500 Big Horn",
+      "condition": "new",
+      "price": 80985.0,
+      "price_currency": "USD"
+    },
+    {
+      "name": "New 2027 RAM 2500 Big Horn",
+      "vin": "3C63R5DL3VG444777",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/74020fd17d8f.html",
+      "year": 2027,
+      "make": "RAM",
+      "model": "2500 Big Horn",
+      "condition": "new",
+      "price": 80540.0,
+      "price_currency": "USD"
+    },
+    {
+      "name": "New 2027 RAM 2500 Big Horn",
+      "vin": "3C63R5DL5VG444778",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/e70dc386e902.html",
+      "year": 2027,
+      "make": "RAM",
+      "model": "2500 Big Horn",
+      "condition": "new",
+      "price": 80985.0,
+      "price_currency": "USD"
+    },
+    {
+      "name": "New 2027 RAM 2500 Big Horn",
+      "vin": "3C63R5DL8VG444774",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/e4259e7c5510.html",
+      "year": 2027,
+      "make": "RAM",
+      "model": "2500 Big Horn",
+      "condition": "new",
+      "price": 80985.0,
+      "price_currency": "USD"
+    },
+    {
+      "name": "New 2027 RAM 2500 Big Horn",
       "vin": "3C63R5DL9VG401853",
       "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/4dd2a8267202.html",
       "year": 2027,
@@ -4546,6 +4832,17 @@
       "model": "2500 Big Horn",
       "condition": "new",
       "price": 77090.0,
+      "price_currency": "USD"
+    },
+    {
+      "name": "New 2027 RAM 2500 Big Horn",
+      "vin": "3C63R5DLXVG444775",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/29414fc9e9ce.html",
+      "year": 2027,
+      "make": "RAM",
+      "model": "2500 Big Horn",
+      "condition": "new",
+      "price": 80540.0,
       "price_currency": "USD"
     },
     {
@@ -4557,6 +4854,39 @@
       "model": "2500 Laramie",
       "condition": "new",
       "price": 87735.0,
+      "price_currency": "USD"
+    },
+    {
+      "name": "New 2027 RAM 2500 Black Express",
+      "vin": "3C63R5HL5VG443530",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/872ba63e91cd.html",
+      "year": 2027,
+      "make": "RAM",
+      "model": "2500 Black Express",
+      "condition": "new",
+      "price": 68241.0,
+      "price_currency": "USD"
+    },
+    {
+      "name": "New 2027 RAM 2500 Black Express",
+      "vin": "3C63R5HL7VG443531",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/b0972dc3a1f2.html",
+      "year": 2027,
+      "make": "RAM",
+      "model": "2500 Black Express",
+      "condition": "new",
+      "price": 68630.0,
+      "price_currency": "USD"
+    },
+    {
+      "name": "New 2027 RAM 2500 Black Express",
+      "vin": "3C63R5HL9VG443532",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/c5b148657db0.html",
+      "year": 2027,
+      "make": "RAM",
+      "model": "2500 Black Express",
+      "condition": "new",
+      "price": 68630.0,
       "price_currency": "USD"
     },
     {
@@ -4573,12 +4903,12 @@
     {
       "name": "New 2027 RAM ProMaster Cargo Van Tradesman",
       "vin": "3C6LRVAG0VE560585",
-      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/2fc1d48ef0a0.html",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/a97f4ac5a020.html",
       "year": 2027,
       "make": "RAM",
       "model": "ProMaster Cargo Van Tradesman",
       "condition": "new",
-      "price": 55415.0,
+      "price": 54115.0,
       "price_currency": "USD"
     },
     {
@@ -4595,34 +4925,45 @@
     {
       "name": "New 2027 RAM ProMaster Cargo Van Tradesman",
       "vin": "3C6LRVBG6VE560217",
-      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/f4851659bab6.html",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/0b2d438084fc.html",
       "year": 2027,
       "make": "RAM",
       "model": "ProMaster Cargo Van Tradesman",
       "condition": "new",
-      "price": 56215.0,
+      "price": 54475.0,
+      "price_currency": "USD"
+    },
+    {
+      "name": "New 2027 RAM ProMaster Cargo Van Tradesman",
+      "vin": "3C6LRVBG8VE560218",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/4325398c556d.html",
+      "year": 2027,
+      "make": "RAM",
+      "model": "ProMaster Cargo Van Tradesman",
+      "condition": "new",
+      "price": 54915.0,
       "price_currency": "USD"
     },
     {
       "name": "New 2027 RAM ProMaster Cargo Van Tradesman",
       "vin": "3C6LRVCG5VE560336",
-      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/ccba6d24328a.html",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/489f11ab3f88.html",
       "year": 2027,
       "make": "RAM",
       "model": "ProMaster Cargo Van Tradesman",
       "condition": "new",
-      "price": 57915.0,
+      "price": 56165.0,
       "price_currency": "USD"
     },
     {
       "name": "New 2027 RAM ProMaster Cargo Van Tradesman",
       "vin": "3C6LRVCG7VE560337",
-      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/b6f89ec37988.html",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/a3fa10d496d6.html",
       "year": 2027,
       "make": "RAM",
       "model": "ProMaster Cargo Van Tradesman",
       "condition": "new",
-      "price": 57915.0,
+      "price": 56615.0,
       "price_currency": "USD"
     },
     {
@@ -4634,6 +4975,72 @@
       "model": "ProMaster Cargo Van Tradesman",
       "condition": "new",
       "price": 57315.0,
+      "price_currency": "USD"
+    },
+    {
+      "name": "New 2027 RAM ProMaster Cargo Van Tradesman",
+      "vin": "3C6LRVDG1VE557710",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/ecff9560777d.html",
+      "year": 2027,
+      "make": "RAM",
+      "model": "ProMaster Cargo Van Tradesman",
+      "condition": "new",
+      "price": 57770.0,
+      "price_currency": "USD"
+    },
+    {
+      "name": "New 2027 RAM ProMaster Cargo Van Tradesman",
+      "vin": "3C6LRVDG3VE551598",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/af8b60a8d9b9.html",
+      "year": 2027,
+      "make": "RAM",
+      "model": "ProMaster Cargo Van Tradesman",
+      "condition": "new",
+      "price": 56015.0,
+      "price_currency": "USD"
+    },
+    {
+      "name": "New 2027 RAM ProMaster Cargo Van Tradesman",
+      "vin": "3C6LRVDG5VE551246",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/282555546932.html",
+      "year": 2027,
+      "make": "RAM",
+      "model": "ProMaster Cargo Van Tradesman",
+      "condition": "new",
+      "price": 55015.0,
+      "price_currency": "USD"
+    },
+    {
+      "name": "New 2027 RAM ProMaster Cargo Van Tradesman",
+      "vin": "3C6LRVDG5VE557709",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/e5719da4f339.html",
+      "year": 2027,
+      "make": "RAM",
+      "model": "ProMaster Cargo Van Tradesman",
+      "condition": "new",
+      "price": 57505.0,
+      "price_currency": "USD"
+    },
+    {
+      "name": "New 2027 RAM ProMaster Cargo Van Tradesman",
+      "vin": "3C6LRVDG7VE552396",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/eb3cdd2e3fe7.html",
+      "year": 2027,
+      "make": "RAM",
+      "model": "ProMaster Cargo Van Tradesman",
+      "condition": "new",
+      "price": 57310.0,
+      "price_currency": "USD"
+    },
+    {
+      "name": "New 2027 RAM ProMaster Cargo Van Tradesman",
+      "vin": "3C6LRVDG9VE552397",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/c6d79a7a45aa.html",
+      "year": 2027,
+      "make": "RAM",
+      "model": "ProMaster Cargo Van Tradesman",
+      "condition": "new",
+      "price": 57310.0,
       "price_currency": "USD"
     },
     {
@@ -4672,12 +5079,23 @@
     {
       "name": "New 2027 RAM 1500 Tradesman",
       "vin": "3C6RRFGG7V4525538",
-      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/1733a24bd1c3.html",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/b90c3af9ea32.html",
       "year": 2027,
       "make": "RAM",
       "model": "1500 Tradesman",
       "condition": "new",
-      "price": 53955.0,
+      "price": 48087.0,
+      "price_currency": "USD"
+    },
+    {
+      "name": "New 2027 RAM 1500 Rumble Bee",
+      "vin": "3C6RRFWT2V4514767",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/bcfd8d61e37f.html",
+      "year": 2027,
+      "make": "RAM",
+      "model": "1500 Rumble Bee",
+      "condition": "new",
+      "price": 66335.0,
       "price_currency": "USD"
     },
     {
@@ -4711,6 +5129,17 @@
       "model": "1500 Big Horn",
       "condition": "new",
       "price": 65775.0,
+      "price_currency": "USD"
+    },
+    {
+      "name": "New 2027 RAM 1500 Warlock",
+      "vin": "3C6SRFGP1V4507148",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/82a459295a3e.html",
+      "year": 2027,
+      "make": "RAM",
+      "model": "1500 Warlock",
+      "condition": "new",
+      "price": 52327.0,
       "price_currency": "USD"
     },
     {
@@ -4749,23 +5178,23 @@
     {
       "name": "New 2027 RAM 2500 Warlock",
       "vin": "3C6UR5CL7VG432928",
-      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/8834f3e1b1b9.html",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/2835f955706d.html",
       "year": 2027,
       "make": "RAM",
       "model": "2500 Warlock",
       "condition": "new",
-      "price": 79105.0,
+      "price": 71397.0,
       "price_currency": "USD"
     },
     {
       "name": "New 2027 RAM 2500 Warlock",
       "vin": "3C6UR5CL9VG432929",
-      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/d45973c7508a.html",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/269a689dced2.html",
       "year": 2027,
       "make": "RAM",
       "model": "2500 Warlock",
       "condition": "new",
-      "price": 79105.0,
+      "price": 71397.0,
       "price_currency": "USD"
     },
     {
@@ -4821,6 +5250,28 @@
       "model": "2500 Laramie",
       "condition": "new",
       "price": 89790.0,
+      "price_currency": "USD"
+    },
+    {
+      "name": "New 2027 RAM 2500 Tradesman",
+      "vin": "3C6UR5HL0VG443536",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/fdcb2807175c.html",
+      "year": 2027,
+      "make": "RAM",
+      "model": "2500 Tradesman",
+      "condition": "new",
+      "price": 66668.0,
+      "price_currency": "USD"
+    },
+    {
+      "name": "New 2027 RAM 2500 Tradesman",
+      "vin": "3C6UR5HL9VG443535",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/6070a519b34f.html",
+      "year": 2027,
+      "make": "RAM",
+      "model": "2500 Tradesman",
+      "condition": "new",
+      "price": 66668.0,
       "price_currency": "USD"
     },
     {
