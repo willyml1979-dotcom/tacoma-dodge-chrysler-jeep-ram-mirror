@@ -1,7 +1,7 @@
 {
   "dealership": "Tacoma Dodge Chrysler Jeep Ram",
-  "generated_at": "2026-12-10T12:47:47",
-  "vehicle_count": 536,
+  "generated_at": "2026-12-11T02:12:08",
+  "vehicle_count": 534,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -2251,17 +2251,6 @@
       "price_currency": "USD"
     },
     {
-      "name": "New 2025 Jeep Grand Cherokee Altitude X",
-      "vin": "1C4RJHAG4SC367872",
-      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/238f80107e83.html",
-      "year": 2025,
-      "make": "Jeep",
-      "model": "Grand Cherokee Altitude X",
-      "condition": "new",
-      "price": 44600.0,
-      "price_currency": "USD"
-    },
-    {
       "name": "New 2025 Jeep Grand Cherokee Limited",
       "vin": "1C4RJHBG0S8768157",
       "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/92d94afb5021.html",
@@ -2291,7 +2280,7 @@
       "make": "Jeep",
       "model": "Grand Cherokee L Limited",
       "condition": "new",
-      "price": 56260.0,
+      "price": 50460.0,
       "price_currency": "USD"
     },
     {
@@ -2302,7 +2291,7 @@
       "make": "Jeep",
       "model": "Grand Cherokee L Limited",
       "condition": "new",
-      "price": 58755.0,
+      "price": 52955.0,
       "price_currency": "USD"
     },
     {
@@ -3006,7 +2995,7 @@
       "make": "Jeep",
       "model": "Grand Cherokee L Laredo Altitude",
       "condition": "new",
-      "price": 51470.0,
+      "price": 41407.0,
       "price_currency": "USD"
     },
     {
@@ -3017,7 +3006,7 @@
       "make": "Jeep",
       "model": "Grand Cherokee L Laredo Altitude",
       "condition": "new",
-      "price": 51975.0,
+      "price": 41878.0,
       "price_currency": "USD"
     },
     {
@@ -3028,7 +3017,7 @@
       "make": "Jeep",
       "model": "Grand Cherokee L Limited Reserve",
       "condition": "new",
-      "price": 58025.0,
+      "price": 47472.0,
       "price_currency": "USD"
     },
     {
@@ -3039,7 +3028,7 @@
       "make": "Jeep",
       "model": "Grand Cherokee L Limited Reserve",
       "condition": "new",
-      "price": 56435.0,
+      "price": 44603.0,
       "price_currency": "USD"
     },
     {
@@ -3050,7 +3039,7 @@
       "make": "Jeep",
       "model": "Grand Cherokee L Limited Reserve",
       "condition": "new",
-      "price": 58025.0,
+      "price": 45963.0,
       "price_currency": "USD"
     },
     {
@@ -3061,7 +3050,7 @@
       "make": "Jeep",
       "model": "Grand Cherokee L Limited",
       "condition": "new",
-      "price": 50840.0,
+      "price": 45327.0,
       "price_currency": "USD"
     },
     {
@@ -3858,17 +3847,6 @@
     },
     {
       "name": "New 2027 Chrysler Pacifica Select",
-      "vin": "2C4RC1BG6VR558219",
-      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/5cebbb932a15.html",
-      "year": 2027,
-      "make": "Chrysler",
-      "model": "Pacifica Select",
-      "condition": "new",
-      "price": 48670.0,
-      "price_currency": "USD"
-    },
-    {
-      "name": "New 2027 Chrysler Pacifica Select",
       "vin": "2C4RC1BG6VR625966",
       "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/c378d3804cd9.html",
       "year": 2027,
@@ -4299,12 +4277,12 @@
     {
       "name": "New 2027 Jeep Wrangler Sport S",
       "vin": "1C4PJXDG8VW621700",
-      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/ec34ac3263ce.html",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/d56476da58e7.html",
       "year": 2027,
       "make": "Jeep",
       "model": "Wrangler Sport S",
       "condition": "new",
-      "price": 50732.0,
+      "price": 50927.0,
       "price_currency": "USD"
     },
     {
@@ -4601,7 +4579,7 @@
       "make": "Jeep",
       "model": "Grand Cherokee L Laredo",
       "condition": "new",
-      "price": 46635.0,
+      "price": 44311.0,
       "price_currency": "USD"
     },
     {
@@ -4612,7 +4590,7 @@
       "make": "Jeep",
       "model": "Grand Cherokee L Laredo Altitude",
       "condition": "new",
-      "price": 51980.0,
+      "price": 48686.0,
       "price_currency": "USD"
     },
     {
@@ -4623,7 +4601,7 @@
       "make": "Jeep",
       "model": "Grand Cherokee L Laredo Altitude",
       "condition": "new",
-      "price": 52785.0,
+      "price": 49390.0,
       "price_currency": "USD"
     },
     {
@@ -4634,7 +4612,7 @@
       "make": "Jeep",
       "model": "Grand Cherokee L Laredo Altitude",
       "condition": "new",
-      "price": 52575.0,
+      "price": 49195.0,
       "price_currency": "USD"
     },
     {
@@ -4645,7 +4623,7 @@
       "make": "Jeep",
       "model": "Grand Cherokee L Limited Reserve",
       "condition": "new",
-      "price": 58665.0,
+      "price": 54818.0,
       "price_currency": "USD"
     },
     {
@@ -4656,7 +4634,7 @@
       "make": "Jeep",
       "model": "Grand Cherokee L Limited Reserve",
       "condition": "new",
-      "price": 58835.0,
+      "price": 54975.0,
       "price_currency": "USD"
     },
     {
@@ -4667,7 +4645,7 @@
       "make": "Jeep",
       "model": "Grand Cherokee L Limited Reserve",
       "condition": "new",
-      "price": 58835.0,
+      "price": 54975.0,
       "price_currency": "USD"
     },
     {
@@ -5355,45 +5333,45 @@
     {
       "name": "New 2027 RAM 2500 Big Horn",
       "vin": "3C63R5DL1VG444776",
-      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/470d678cc9b2.html",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/6fee0631099a.html",
       "year": 2027,
       "make": "RAM",
       "model": "2500 Big Horn",
       "condition": "new",
-      "price": 80985.0,
+      "price": 72715.0,
       "price_currency": "USD"
     },
     {
       "name": "New 2027 RAM 2500 Big Horn",
       "vin": "3C63R5DL3VG444777",
-      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/74020fd17d8f.html",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/f04f90080790.html",
       "year": 2027,
       "make": "RAM",
       "model": "2500 Big Horn",
       "condition": "new",
-      "price": 80540.0,
+      "price": 72326.0,
       "price_currency": "USD"
     },
     {
       "name": "New 2027 RAM 2500 Big Horn",
       "vin": "3C63R5DL5VG444778",
-      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/e70dc386e902.html",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/3ebc5aa75220.html",
       "year": 2027,
       "make": "RAM",
       "model": "2500 Big Horn",
       "condition": "new",
-      "price": 80985.0,
+      "price": 72715.0,
       "price_currency": "USD"
     },
     {
       "name": "New 2027 RAM 2500 Big Horn",
       "vin": "3C63R5DL8VG444774",
-      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/e4259e7c5510.html",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/3c8d89aaaeff.html",
       "year": 2027,
       "make": "RAM",
       "model": "2500 Big Horn",
       "condition": "new",
-      "price": 80985.0,
+      "price": 72715.0,
       "price_currency": "USD"
     },
     {
@@ -5410,12 +5388,12 @@
     {
       "name": "New 2027 RAM 2500 Big Horn",
       "vin": "3C63R5DLXVG444775",
-      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/29414fc9e9ce.html",
+      "url": "https://willyml1979-dotcom.github.io/tacoma-dodge-chrysler-jeep-ram-mirror/new/6ccd24b8faac.html",
       "year": 2027,
       "make": "RAM",
       "model": "2500 Big Horn",
       "condition": "new",
-      "price": 80540.0,
+      "price": 72326.0,
       "price_currency": "USD"
     },
     {
